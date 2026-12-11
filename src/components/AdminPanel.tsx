@@ -153,7 +153,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
   const [showEventModal, setShowEventModal] = React.useState(false);
   const [newEvent, setNewEvent] = React.useState({
     month: 3,
-    monthName: 'Marzo 2026',
+    monthName: `Marzo ${new Date().getFullYear()}`,
     dateStr: '',
     title: '',
     category: 'Institucional',
@@ -252,7 +252,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
     setShowEventModal(false);
     setNewEvent({
       month: 3,
-      monthName: 'Marzo 2026',
+      monthName: `Marzo ${new Date().getFullYear()}`,
       dateStr: '',
       title: '',
       category: 'Institucional',
@@ -360,7 +360,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
               </span>
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold text-white mt-1">
-              Gestión Centralizada del Onboarding 2026
+              Gestión Centralizada del Onboarding
             </h1>
             <p className="text-xs sm:text-sm text-slate-300 mt-1">
               Sesión activa como: <span className="font-mono text-[#CFB07A] font-bold">{adminEmail}</span>
@@ -462,7 +462,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                 </span>
               </div>
               <p className="text-[11px] text-slate-300 leading-relaxed">
-                Panel de Administración y Control Centralizado • Onboarding 2026.
+                Panel de Administración y Control Centralizado.
               </p>
             </div>
           </div>
@@ -634,7 +634,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
               className="px-4 py-2 rounded-xl bg-[#7A1C1C] hover:bg-[#5A1212] text-white text-xs font-bold transition flex items-center gap-1.5 shadow-sm"
             >
               <Plus className="w-4 h-4" />
-              <span>Nuevo Evento 2026</span>
+              <span>Nuevo Evento</span>
             </button>
           </div>
 
@@ -1029,7 +1029,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                   </div>
                   <h4 className="font-bold text-slate-900 text-sm">Exportar Respaldo (JSON)</h4>
                   <p className="text-xs text-slate-500 leading-relaxed">
-                    Descarga un archivo con todos los directivos, niveles del organigrama, eventos 2026 y configuración activa.
+                    Descarga un archivo con todos los directivos, niveles del organigrama, eventos del calendario y configuración activa.
                   </p>
                 </div>
                 <button
@@ -1153,7 +1153,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
         <div className="fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4 backdrop-blur-xs">
           <div className="bg-white rounded-3xl max-w-md w-full p-6 space-y-4 shadow-2xl border-2 border-[#D4B26F]">
             <div className="flex items-center justify-between border-b pb-3">
-              <h3 className="font-bold text-slate-900 text-base">Añadir Evento al Calendario 2026</h3>
+              <h3 className="font-bold text-slate-900 text-base">Añadir Evento al Calendario</h3>
               <button onClick={() => setShowEventModal(false)} className="text-slate-400 hover:text-slate-800">✕</button>
             </div>
 
@@ -1190,7 +1190,7 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                     onChange={(e) => {
                       const m = parseInt(e.target.value);
                       const monthNames = ['', 'Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
-                      setNewEvent({ ...newEvent, month: m, monthName: `${monthNames[m]} 2026` });
+                      setNewEvent({ ...newEvent, month: m, monthName: `${monthNames[m]} ${new Date().getFullYear()}` });
                     }}
                     className="w-full p-2 rounded-lg border border-slate-200"
                   >

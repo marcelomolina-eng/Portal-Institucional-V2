@@ -58,7 +58,7 @@ export const MissionCheckpointFooter: React.FC<MissionCheckpointFooterProps> = (
           </h4>
           <p className="text-xs text-slate-500">
             {isFinalMission 
-              ? 'Marca como completada para emitir tu Diploma Oficial 2026.' 
+              ? 'Marca como completada para emitir tu Diploma Oficial.' 
               : `Marca esta etapa como leída y continúa hacia ${nextMissionTitle}.`}
           </p>
         </div>

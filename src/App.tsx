@@ -690,7 +690,7 @@ export default function App() {
                 Colegio Informático • Comunidad Educativa Educar SRL
               </p>
               <p className="text-xs text-[#CFB07A] font-serif-title font-semibold tracking-[0.06em] leading-[1.5]">
-                Verita Vinci • Operación Informático: Una misión: descubrir todo lo que nos une © 2026
+                Verita Vinci • Operación Informático: Una misión: descubrir todo lo que nos une
               </p>
             </div>
           </div>

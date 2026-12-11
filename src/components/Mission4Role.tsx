@@ -292,7 +292,7 @@ export const Mission4Role: React.FC<Mission4RoleProps> = ({
               Comunidad Educativa Educar SRL
             </span>
             <span className="text-xs text-slate-300 tracking-[0.04em]">
-              Colegio Informático • Ciclo Lectivo 2026
+              Colegio Informático • Operación Informático
             </span>
           </div>
         </div>

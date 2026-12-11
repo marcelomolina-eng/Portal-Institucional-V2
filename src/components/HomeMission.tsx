@@ -57,7 +57,7 @@ export const HomeMission: React.FC<HomeMissionProps> = ({
       code: 'MISIÓN 02',
       title: 'Explorar nuestra esencia',
       subtitle: 'Nuestra esencia en acción',
-      desc: 'Adéntrate en las iniciativas vivas: Wellness, Copa Informática, Expo Proyecto, Robótica, IA, Bilingüe y el Calendario Anual 2026.',
+      desc: 'Adéntrate en las iniciativas vivas: Wellness, Copa Informática, Expo Proyecto, Robótica, IA, Bilingüe y el Calendario Anual.',
       icon: <Sparkles className="w-6 h-6 text-[#008751]" />,
       badge: '8 iniciativas y calendario',
       bgGrad: 'from-emerald-50 to-teal-50 border-emerald-200'
@@ -115,9 +115,6 @@ export const HomeMission: React.FC<HomeMissionProps> = ({
               <div className="flex items-center justify-between">
                 <span className="text-xs font-bold uppercase tracking-[0.08em] text-[#CFB07A] font-mono">
                   OPERACIÓN INFORMÁTICO
-                </span>
-                <span className="text-[11px] bg-[#01913F] px-2 py-0.5 rounded text-white font-mono font-bold tracking-normal">
-                  2026
                 </span>
               </div>
               <div className="text-lg sm:text-xl font-bold text-white text-left">
@@ -178,9 +175,6 @@ export const HomeMission: React.FC<HomeMissionProps> = ({
                   className="w-40 sm:w-48 h-auto object-contain drop-shadow-2xl transition-transform duration-300 group-hover:scale-105"
                 />
                 <div className="mt-3 pt-3 border-t border-[#CFB07A]/40 w-full">
-                  <span className="font-serif-title text-sm font-bold text-[#CFB07A] tracking-widest block uppercase">
-                    Verita Vinci
-                  </span>
                   <span className="text-[10px] text-slate-300 tracking-wider uppercase font-semibold">
                     Escudo institucional oficial
                   </span>
@@ -238,7 +232,7 @@ export const HomeMission: React.FC<HomeMissionProps> = ({
               </span>
             </h2>
             <p className="text-sm text-slate-700 leading-[1.5] max-w-[65ch] text-left mt-0.5">
-              Explora cada capítulo para desbloquear tu Certificado Oficial de Incorporación 2026.
+              Explora cada capítulo para desbloquear tu Certificado Oficial de Incorporación.
             </p>
           </div>
 
@@ -334,7 +328,7 @@ export const HomeMission: React.FC<HomeMissionProps> = ({
                 {isDiplomaUnlocked ? '¡Meta desbloqueada!' : 'Meta final (bloqueada)'}
               </span>
               <h3 className="text-[1.125rem] font-bold text-slate-900 leading-[1.3] text-left">
-                Certificación y diploma oficial 2026
+                Certificación y diploma oficial
               </h3>
             </div>
             <p className="text-sm text-slate-700 mt-1 max-w-[65ch] leading-[1.5] text-left">

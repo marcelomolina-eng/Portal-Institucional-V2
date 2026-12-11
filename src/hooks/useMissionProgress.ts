@@ -25,7 +25,7 @@ export const MISSION_METADATA: Record<string, { code: string; title: string; sub
     code: 'Misión 02',
     title: 'Esencia en Acción',
     subtitle: 'Nuestra Esencia en Acción',
-    desc: 'Las 8 iniciativas pilares (Robótica, IA, Wellness, STEAM) y el Calendario Anual 2026.'
+    desc: 'Las iniciativas pilares (Robótica, IA, Wellness, STEAM) y el Calendario Anual.'
   },
   mision3: {
     code: 'Misión 03',

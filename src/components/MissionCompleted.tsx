@@ -110,7 +110,8 @@ export const MissionCompleted: React.FC<MissionCompletedProps> = ({
 
     setIsGenerating(true);
 
-    const folio = `CI-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+    const currentYear = new Date().getFullYear();
+    const folio = `CI-${currentYear}-${Math.floor(1000 + Math.random() * 9000)}`;
     const timestamp = new Date().toLocaleString('es-AR', { dateStyle: 'short', timeStyle: 'short' });
     const rawData = `${fullName}|${role}|${entryDate}|${folio}`;
     const hash = await sha256(rawData);
@@ -164,7 +165,7 @@ export const MissionCompleted: React.FC<MissionCompletedProps> = ({
       <div className="bg-gradient-to-r from-[#1C1A17] via-[#2A1513] to-[#12231A] text-white p-6 sm:p-10 rounded-3xl border-3 border-[#CFB07A] shadow-2xl relative overflow-hidden">
         <div className="relative z-10 max-w-[65ch] space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#CFB07A] text-[#1C1A17] text-xs font-bold uppercase tracking-[0.06em] shadow-md">
-            <Award className="w-4 h-4 text-[#DE4034]" /> MISIÓN CUMPLIDA • CICLO LECTIVO 2026
+            <Award className="w-4 h-4 text-[#DE4034]" /> MISIÓN CUMPLIDA • INCORPORACIÓN INSTITUCIONAL
           </div>
 
           <h1 className="text-[2rem] font-bold text-white tracking-tight leading-[1.25] text-left">
@@ -377,7 +378,7 @@ export const MissionCompleted: React.FC<MissionCompletedProps> = ({
               </div>
 
               <p className="text-sm text-slate-700 leading-[1.5] pt-2 text-center max-w-[65ch] mx-auto">
-                Reconociendo su compromiso ético, vocación pedagógica y bienvenida oficial a la familia educativa Educar SRL para el Ciclo Lectivo 2026.
+                Reconociendo su compromiso ético, vocación pedagógica y bienvenida oficial a la familia educativa Educar SRL para el Ciclo Lectivo {new Date().getFullYear()}.
               </p>
             </div>
 
@@ -406,10 +407,10 @@ export const MissionCompleted: React.FC<MissionCompletedProps> = ({
             <div className="relative z-10 pt-4 flex items-center justify-between text-[10px] text-slate-400 font-mono border-t border-dashed border-slate-200">
               <span>Fecha: {generatedDiploma ? generatedDiploma.entryDate : entryDate}</span>
               <span className="font-bold text-[#DE4034]">
-                Folio: {generatedDiploma ? generatedDiploma.certificateFolio : 'CI-2026-DEMO'}
+                Folio: {generatedDiploma ? generatedDiploma.certificateFolio : `CI-${new Date().getFullYear()}-DEMO`}
               </span>
               <span className="truncate max-w-[120px]">
-                Hash: {generatedDiploma ? generatedDiploma.verificationHash.slice(0, 10) + '...' : '0xSECURE2026'}
+                Hash: {generatedDiploma ? generatedDiploma.verificationHash.slice(0, 10) + '...' : `0xSECURE${new Date().getFullYear()}`}
               </span>
             </div>
           </div>

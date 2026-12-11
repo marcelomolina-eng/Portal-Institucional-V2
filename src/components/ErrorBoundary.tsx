@@ -67,7 +67,7 @@ export class ErrorBoundary extends Component<Props, State> {
 
             <div className="space-y-2">
               <span className="text-[10px] font-mono font-bold tracking-wider px-2.5 py-0.5 rounded bg-[#DE4034]/20 text-[#F7F3EA] uppercase">
-                Sistema de Recuperación • Portal 2026
+                Sistema de Recuperación • Portal Institucional
               </span>
               <h1 className="text-xl sm:text-2xl font-extrabold text-white">
                 Se ha detectado una interrupción

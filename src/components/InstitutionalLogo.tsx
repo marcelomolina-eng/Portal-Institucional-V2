@@ -59,17 +59,6 @@ export const InstitutionalLogo: React.FC<LogoProps> = ({
               Educar
             </span>
           </div>
-
-          <div className="flex items-center gap-2 mt-0.5">
-            {showMotto && (
-              <span className="font-serif-title text-[11px] font-bold text-[#CFB07A] tracking-wider uppercase">
-                Verita Vinci
-              </span>
-            )}
-            <span className={`text-[11px] font-medium tracking-wide ${isLight ? 'text-slate-500' : 'text-slate-200'}`}>
-              • Portal Onboarding 2026
-            </span>
-          </div>
         </div>
       )}
     </div>

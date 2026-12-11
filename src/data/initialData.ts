@@ -332,18 +332,18 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-1',
     month: 2,
-    monthName: 'Febrero 2026',
+    monthName: 'Febrero',
     dateStr: '16 de Febrero',
     title: 'Reincorporación Docente y Bienvenida Institucional',
     category: 'Institucional',
     responsible: 'Dirección Académica & RRHH',
-    description: 'Jornada inaugural del ciclo lectivo 2026, presentación de nuevos colaboradores y desayuno de integración.',
+    description: 'Jornada inaugural del ciclo lectivo, presentación de nuevos colaboradores y desayuno de integración.',
     targetAudience: 'Todo el personal docente y no-docente'
   },
   {
     id: 'cal-2',
     month: 2,
-    monthName: 'Febrero 2026',
+    monthName: 'Febrero',
     dateStr: '23 de Febrero',
     title: 'Taller de Inducción Tecnológica y Plataformas Educar',
     category: 'Tecnología & IA',
@@ -354,9 +354,9 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-3',
     month: 3,
-    monthName: 'Marzo 2026',
+    monthName: 'Marzo',
     dateStr: '02 de Marzo',
-    title: 'Inicio Oficial de Clases Ciclo Lectivo 2026',
+    title: 'Inicio Oficial de Clases del Ciclo Lectivo',
     category: 'Académico',
     responsible: 'Equipo Directivo',
     description: 'Acto de apertura de nivel inicial, primario y secundario con presencia de toda la comunidad educativa.',
@@ -387,9 +387,9 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-6',
     month: 5,
-    monthName: 'Mayo 2026',
+    monthName: 'Mayo',
     dateStr: '18 de Mayo',
-    title: 'Lanzamiento Oficial: Copa Informática 2026',
+    title: 'Lanzamiento Oficial: Copa Informática',
     category: 'Deportes',
     responsible: 'Coti Basualdo',
     description: 'Apertura de los torneos intercasas, asignación de capitanes y fixture de competencias deportivas y recreativas.',
@@ -398,7 +398,7 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-7',
     month: 6,
-    monthName: 'Junio 2026',
+    monthName: 'Junio',
     dateStr: '12 de Junio',
     title: 'English Immersion Day & Cambridge Prep',
     category: 'Bilingüe',
@@ -409,7 +409,7 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-8',
     month: 7,
-    monthName: 'Julio 2026',
+    monthName: 'Julio',
     dateStr: '10 de Julio',
     title: 'Encuentro de Cierre Primer Cuatrimestre y Brindis',
     category: 'Institucional',
@@ -420,7 +420,7 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-9',
     month: 8,
-    monthName: 'Agosto 2026',
+    monthName: 'Agosto',
     dateStr: '21 de Agosto',
     title: 'Desafío STEAM & Maker Fest: Robótica en Acción',
     category: 'Robótica & Maker',
@@ -431,7 +431,7 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-10',
     month: 9,
-    monthName: 'Septiembre 2026',
+    monthName: 'Septiembre',
     dateStr: '11 de Septiembre',
     title: 'Día del Educador & Gran Homenaje al Personal',
     category: 'Institucional',
@@ -442,9 +442,9 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-11',
     month: 10,
-    monthName: 'Octubre 2026',
+    monthName: 'Octubre',
     dateStr: '23 de Octubre',
-    title: 'Gran Gala Anual: EXPO PROYECTO 2026',
+    title: 'Gran Gala Anual: EXPO PROYECTO',
     category: 'Innovación',
     responsible: 'Sofi Lorenzo',
     description: 'Exposición magistral de proyectos ABP, ciencia aplicada, tecnología y desarrollo comunitario.',
@@ -453,7 +453,7 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-12',
     month: 11,
-    monthName: 'Noviembre 2026',
+    monthName: 'Noviembre',
     dateStr: '13 de Noviembre',
     title: 'Final de la Copa Informática y Fiesta de Premiación',
     category: 'Deportes',
@@ -464,12 +464,12 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
   {
     id: 'cal-13',
     month: 12,
-    monthName: 'Diciembre 2026',
+    monthName: 'Diciembre',
     dateStr: '18 de Diciembre',
     title: 'Acto de Colación de Grados y Fiesta de Fin de Año',
     category: 'Institucional',
     responsible: 'Gerencia & Dirección',
-    description: 'Graduación de promociones 2026 y tradicional brindis de fin de año del equipo Educar.',
+    description: 'Graduación de promociones y tradicional brindis de fin de año del equipo Educar.',
     targetAudience: 'Toda la comunidad'
   }
 ];
@@ -477,8 +477,8 @@ export const INITIAL_CALENDAR: CalendarEvent[] = [
 export const INITIAL_NOTICES: NoticeItem[] = [
   {
     id: 'not-1',
-    date: '03 de Noviembre, 2026',
-    title: '¡Bienvenidos a la Operación Informático 2026!',
+    date: '03 de Noviembre',
+    title: '¡Bienvenidos a la Operación Informático!',
     content: 'Comenzamos una nueva etapa de inducción institucional. Los invitamos a explorar las cuatro misiones de este portal para descubrir la identidad que nos une y certificar su incorporación a la comunidad Educar.',
     author: 'Natali Miño (RRHH)',
     priority: 'alta',

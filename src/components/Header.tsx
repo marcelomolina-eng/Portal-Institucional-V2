@@ -152,10 +152,6 @@ export const Header: React.FC<HeaderProps> = ({
               );
             })}
           </div>
-
-          <div className="text-[11px] text-[#CFB07A] font-serif-title font-bold tracking-widest hidden lg:block uppercase">
-            Verita Vinci • Educar 2026
-          </div>
         </div>
       </nav>
 

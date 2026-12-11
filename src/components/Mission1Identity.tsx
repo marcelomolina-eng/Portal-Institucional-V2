@@ -157,7 +157,7 @@ export const Mission1Identity: React.FC<Mission1IdentityProps> = ({
       desc: 'Alianza internacional de certificaciones en inglés e inauguración de los laboratorios STEAM y talleres de robótica y prototipado 3D.'
     },
     {
-      year: '2021 - 2026',
+      year: '2021 - Actualidad',
       title: 'Era de la Inteligencia Artificial y Liderazgo Humano',
       desc: 'Integración pedagógica de IA ética, programas de bienestar integral docente (Wellness), Expo Proyecto anual y consolidación de la Operación Informático.'
     }

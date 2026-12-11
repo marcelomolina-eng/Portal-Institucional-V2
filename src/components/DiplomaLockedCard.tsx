@@ -117,7 +117,7 @@ export const DiplomaLockedCard: React.FC<DiplomaLockedCardProps> = ({
         <div className="flex items-center justify-between">
           <div>
             <h2 className="text-[1.5rem] font-bold text-slate-900 leading-[1.25] text-left">
-              Requisitos de certificación Operación 2026
+              Requisitos de certificación Operación Informático
             </h2>
             <p className="text-sm text-slate-700 leading-[1.5] max-w-[65ch] text-left mt-0.5">
               Haz clic en cualquier misión para ingresar y completarla.

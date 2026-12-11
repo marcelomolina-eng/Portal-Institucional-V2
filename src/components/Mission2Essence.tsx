@@ -149,7 +149,7 @@ export const Mission2Essence: React.FC<Mission2EssenceProps> = ({
               Explorar nuestra esencia en acción
             </h1>
             <p className="text-base text-emerald-50 max-w-[65ch] leading-[1.5] text-left">
-              Las iniciativas pilares que marcan el ritmo del año y el calendario anual integrado 2026. Escucha a cada referente presentar su proyecto institucional.
+              Las iniciativas pilares que marcan el ritmo del año y el calendario anual integrado. Escucha a cada referente presentar su proyecto institucional.
             </p>
           </div>
 
@@ -203,7 +203,7 @@ export const Mission2Essence: React.FC<Mission2EssenceProps> = ({
           }`}
         >
           <Calendar className={`w-4 h-4 ${activeSection === 'calendario' ? 'text-white' : 'text-[#00875A]'}`} />
-          <span>Calendario anual 2026</span>
+          <span>Calendario anual</span>
           <span
             className={`text-xs px-2 py-0.5 rounded-full font-bold font-mono transition-colors ${
               activeSection === 'calendario'
@@ -332,7 +332,7 @@ export const Mission2Essence: React.FC<Mission2EssenceProps> = ({
             <div>
               <h2 className="text-xl font-bold text-slate-900 flex items-center gap-2">
                 <Calendar className="w-5 h-5 text-[#008751]" />
-                <span>Calendario anual de eventos e hitos 2026</span>
+                <span>Calendario anual de eventos e hitos</span>
               </h2>
               <p className="text-xs sm:text-sm text-slate-500">
                 Cronograma oficial de actividades, celebraciones y encuentros de la comunidad educativa.

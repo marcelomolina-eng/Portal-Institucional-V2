@@ -354,7 +354,7 @@ export const Mission3Community: React.FC<Mission3CommunityProps> = ({
                           <span className="text-[#DE4034] font-bold">Orden #{coord.orden ?? 1}</span>
                         </span>
                         <span className="text-[#1E3A8A] font-bold flex items-center gap-1">
-                          Equipo Educar 2026
+                          Equipo Educar
                         </span>
                       </div>
                     </div>
@@ -568,7 +568,7 @@ export const Mission3Community: React.FC<Mission3CommunityProps> = ({
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-3 border-t border-slate-100 text-xs text-slate-500">
                 <div className="flex items-center gap-2">
                   <Building className="w-4 h-4 text-[#00875A]" />
-                  <span>Organigrama oficial y actualizado para el ciclo lectivo y operativo 2026.</span>
+                  <span>Organigrama oficial y actualizado de la institución.</span>
                 </div>
                 <button
                   type="button"
